@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+db.sqlite3
+media/
+server.log
+take_screenshots.py
+take_exam_screenshot.py
+.claude/
+screenshots/
